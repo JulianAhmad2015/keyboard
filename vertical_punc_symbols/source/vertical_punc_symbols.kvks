@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<visualkeyboard>
+  <header>
+    <version>10.0</version>
+    <kbdname>vertical_punc_symbols</kbdname>
+    <flags/>
+  </header>
+  <encoding name="unicode" fontname="Unifont" fontsize="12">
+    <layer shift="">
+      <key vkey="K_1">︐</key>
+      <key vkey="K_2">︑</key>
+      <key vkey="K_3">︒</key>
+      <key vkey="K_4">︓</key>
+      <key vkey="K_5">︔</key>
+      <key vkey="K_6">︕</key>
+      <key vkey="K_7">︖</key>
+      <key vkey="K_8">︗</key>
+      <key vkey="K_9">︘</key>
+      <key vkey="K_0">︙</key>
+    </layer>
+  </encoding>
+</visualkeyboard>

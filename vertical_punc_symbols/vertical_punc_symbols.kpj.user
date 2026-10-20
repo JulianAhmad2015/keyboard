@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KeymanDeveloperProjectUser>
+  <ViewState>
+    <tab>4</tab>
+    <showhelp>1</showhelp>
+    <path>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\vertical_punc_symbols.kpj</path>
+  </ViewState>
+  <FileStates>
+    <FileState>
+      <ID>id_ede98e4633e239f933cbfd1f4e1b766c</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\HISTORY.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_53e892b8b41cc4caece1cfd5ef21d6e7</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\LICENSE.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_0730bb7c2e8f9ea2438b52e419dd86c9</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\README.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_d4d56a1542eb0066e595cd488a6e5945</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\vertical_punc_symbols.kpj</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_90c15476adf0db2c485dd64ddef7da12</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\vertical_punc_symbols.kpj.user</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_8da344c4cea6f467013357fe099006f5</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\readme.htm</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_f8656fc5a325abd4512f86b94867c194</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.ico</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_9d7d01e232474b9db286f5712adab74f</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.keyman-touch-layout</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_2181fbe2d8bc66213358b939c898e3a6</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.kmn</FullPath>
+      <IDEState>
+        <CharFont>Unifont|9|   |0</CharFont>
+        <LayoutDisplay102Key>0</LayoutDisplay102Key>
+        <DebugDefaultFont>1</DebugDefaultFont>
+        <DebugFont>Unifont|9|   |0</DebugFont>
+        <DisplayMapFont>Consolas|-9|   |0</DisplayMapFont>
+        <CodeFont>Consolas|9|   |0</CodeFont>
+      </IDEState>
+      <Debug>False</Debug>
+    </FileState>
+    <FileState>
+      <ID>id_4caeeb5cfbadd23af343ef80890f788d</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.kps</FullPath>
+      <IDEState>
+        <CodeFont>Consolas|-9|   |0</CodeFont>
+        <CharFont>Consolas|-9|   |0</CharFont>
+      </IDEState>
+    </FileState>
+    <FileState>
+      <ID>id_563ec0b0c1abcdab75b78523c77aa587</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.kvks</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_356e5d149c1e539356d72698c1e401a6</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\welcome.htm</FullPath>
+      <IDEState>
+        <CodeFont>Consolas|-9|   |0</CodeFont>
+        <CharFont>Consolas|-9|   |0</CharFont>
+      </IDEState>
+    </FileState>
+    <FileState>
+      <ID>id_2648bf544cd56c58856779a38c045b05</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\..\build\vertical_punc_symbols.kmx</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_29cb34534889a5f16588ff763e031f40</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\..\build\vertical_punc_symbols.js</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_0cd2ca0e0cae3fe487b67fedf213f408</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\..\build\vertical_punc_symbols.kvk</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_c296b5df3dc126e219e0173fcbc1baec</ID>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\..\LICENSE.md</FullPath>
+    </FileState>
+  </FileStates>
+  <MRU>
+    <File>
+      <ID>id_MRU0</ID>
+      <Filename>vertical_punc_symbols.kps</Filename>
+      <FileType>.kps</FileType>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.kps</FullPath>
+    </File>
+    <File>
+      <ID>id_MRU1</ID>
+      <Filename>welcome.htm</Filename>
+      <FileType>.htm</FileType>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\welcome.htm</FullPath>
+    </File>
+    <File>
+      <ID>id_MRU2</ID>
+      <Filename>vertical_punc_symbols.kmn</Filename>
+      <FileType>.kmn</FileType>
+      <FullPath>C:\Users\Julian Ahmad\OneDrive\Documents\Keyman Developer\Projects\vertical_punc_symbols\source\vertical_punc_symbols.kmn</FullPath>
+    </File>
+  </MRU>
+</KeymanDeveloperProjectUser>
