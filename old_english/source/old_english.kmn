@@ -1,0 +1,35 @@
+﻿c old_english generated from template at 2026-12-03 21:29:13
+c with name "Old English"
+store(&VERSION) '10.0'
+store(&NAME) 'Old English'
+store(&COPYRIGHT) 'Copyright © Julian'
+store(&KEYBOARDVERSION) '1.0'
+store(&TARGETS) 'any'
+store(&BITMAP) 'old_english.ico'
+store(&VISUALKEYBOARD) 'old_english.kvks'
+store(&LAYOUTFILE) 'old_english.keyman-touch-layout'
+
+begin Unicode > use(main)
+
+group(main) using keys
++ [SHIFT K_V] > 'ẞ'
++ [K_V] > 'ß'
++ [SHIFT K_Z] > 'Þ'
++ [K_Z] > 'þ'
++ [K_X] > 'ꭗ'
++ [SHIFT K_K] > 'Ր'
++ [K_K] > 'ſ'
++ [K_T] > 'ꞇ'
++ [SHIFT K_W] > 'Ƿ'
++ [K_W] > 'ƿ'
++ [K_R] > 'ꞃ'
++ [K_I] > 'ı'
++ [SHIFT K_H] > 'Һ'
++ [K_G] > 'ᵹ'
++ [K_F] > 'ꝼ'
++ [SHIFT K_J] > 'Ð'
++ [K_J] > 'ð'
++ [K_D] > 'ꝺ'
++ [SHIFT K_Q] > 'Æ'
++ [K_Q] > 'æ'
++ [K_Y] > 'ẏ'

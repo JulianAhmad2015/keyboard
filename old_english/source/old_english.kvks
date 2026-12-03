@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<visualkeyboard>
+  <header>
+    <version>10.0</version>
+    <kbdname>old_english</kbdname>
+    <flags/>
+  </header>
+  <encoding name="unicode" fontname="Quivira" fontsize="12">
+    <layer shift="">
+      <key vkey="K_Y">ẏ</key>
+      <key vkey="K_Q">æ</key>
+      <key vkey="K_D">ꝺ</key>
+      <key vkey="K_J">ð</key>
+      <key vkey="K_F">ꝼ</key>
+      <key vkey="K_G">ᵹ</key>
+      <key vkey="K_I">ı</key>
+      <key vkey="K_R">ꞃ</key>
+      <key vkey="K_W">ƿ</key>
+      <key vkey="K_T">ꞇ</key>
+      <key vkey="K_K">Ր</key>
+      <key vkey="K_X">ꭗ</key>
+      <key vkey="K_Z">þ</key>
+      <key vkey="K_V">ß</key>
+    </layer>
+    <layer shift="S">
+      <key vkey="K_Q">Æ</key>
+      <key vkey="K_J">Ð</key>
+      <key vkey="K_H">Һ</key>
+      <key vkey="K_W">Ƿ</key>
+      <key vkey="K_Z">Þ</key>
+      <key vkey="K_V">ẞ</key>
+    </layer>
+  </encoding>
+</visualkeyboard>
